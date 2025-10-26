@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|c:\\users\\dell\\downloads\\photogallery-desktop-v16\\photogallery-desktop-v16\\photogallery-desktop\\imagegallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\imagegallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\imagegallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\imagegallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\firstscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\firstscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\editimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\editimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\editpersonmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\editpersonmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\showpersonmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\showpersonmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\editimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\editimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\photogallery-desktop\\details_undo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C90D10A-17B3-4F49-B9EB-87E2B8015A69}|PhotoGallery-Desktop\\PhotoGallery-Desktop.csproj|solutionrelative:photogallery-desktop\\details_undo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A6B52A-AE3C-41FA-861B-4AE732EAA0DA}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\businesslogiclayer\\editimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A6B52A-AE3C-41FA-861B-4AE732EAA0DA}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\editimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46A6B52A-AE3C-41FA-861B-4AE732EAA0DA}|BusinessLogicLayer\\BusinessLogicLayer.csproj|C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\businesslogiclayer\\foldermetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46A6B52A-AE3C-41FA-861B-4AE732EAA0DA}|BusinessLogicLayer\\BusinessLogicLayer.csproj|solutionrelative:businesslogiclayer\\foldermetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageGallery.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\ImageGallery.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\ImageGallery.cs",
+              "ToolTip": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\ImageGallery.cs",
+              "RelativeToolTip": "PhotoGallery-Desktop\\ImageGallery.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAcwLwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:41:14.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImageGallery.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\ImageGallery.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\ImageGallery.cs",
+              "ToolTip": "E:\\fyp\\desktop\\16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\ImageGallery.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T15:41:10.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\Program.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\Program.cs",
+              "RelativeToolTip": "PhotoGallery-Desktop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T13:35:00.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FirstScreen.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\FirstScreen.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\FirstScreen.cs",
+              "ToolTip": "E:\\fyp\\desktop\\16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\FirstScreen.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T05:57:55.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\Details.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\Details.cs",
+              "ToolTip": "E:\\fyp\\desktop\\15\\PhotoGallery-Desktop-v15\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\Details.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:07:27.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditImage.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\EditImage.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\EditImage.cs",
+              "ToolTip": "E:\\fyp\\desktop\\15\\PhotoGallery-Desktop-v15\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\EditImage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:06:34.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditPersonMetadata.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\EditPersonMetadata.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\EditPersonMetadata.cs",
+              "ToolTip": "E:\\fyp\\desktop\\15\\PhotoGallery-Desktop-v15\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\EditPersonMetadata.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:08:49.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShowPersonMetadata.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\ShowPersonMetadata.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\ShowPersonMetadata.cs",
+              "ToolTip": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\ShowPersonMetadata.cs",
+              "RelativeToolTip": "PhotoGallery-Desktop\\ShowPersonMetadata.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAQwHEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:12:10.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditImage.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\EditImage.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\EditImage.cs",
+              "ToolTip": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\EditImage.cs",
+              "RelativeToolTip": "PhotoGallery-Desktop\\EditImage.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAMwFcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:06:41.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details_Undo.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\Details_Undo.cs",
+              "RelativeDocumentMoniker": "PhotoGallery-Desktop\\Details_Undo.cs",
+              "ToolTip": "E:\\fyp\\desktop\\15\\PhotoGallery-Desktop-v15\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop\\Details_Undo.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:06:13.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditImageModel.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\BusinessLogicLayer\\EditImageModel.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\EditImageModel.cs",
+              "ToolTip": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\BusinessLogicLayer\\EditImageModel.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\EditImageModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T07:27:07.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FolderMetadata.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\BusinessLogicLayer\\FolderMetadata.cs",
+              "RelativeDocumentMoniker": "BusinessLogicLayer\\FolderMetadata.cs",
+              "ToolTip": "C:\\Users\\dell\\Downloads\\PhotoGallery-Desktop-v16\\PhotoGallery-Desktop-v16\\BusinessLogicLayer\\FolderMetadata.cs",
+              "RelativeToolTip": "BusinessLogicLayer\\FolderMetadata.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T19:49:23.067Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 385,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
